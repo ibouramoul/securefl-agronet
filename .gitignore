@@ -1,0 +1,11 @@
+.venv/
+.venv-torch/
+__pycache__/
+.pytest_cache/
+data/plantvillage/
+data/pv_features*.npz
+data/partitions/
+results/logs/*.csv
+results/*.json
+*.pt
+*.pth

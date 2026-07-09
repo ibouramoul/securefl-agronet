@@ -1,0 +1,10 @@
+{
+  "title": "SecureFL-AgroNet: Audit-Anchored Federated Learning for Plant Disease Detection",
+  "description": "Reproducibility package: code, configs, seeds, and unit tests for expert-audited semi-supervised federated learning with SPRT-based Byzantine detection, evaluated on PlantVillage.",
+  "creators": [
+    {"name": "Bouramoul, Imed Eddine", "affiliation": "IAOA Laboratory, Larbi Ben M'hidi University, Oum El Bouaghi, Algeria"}
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "keywords": ["federated learning", "Byzantine robustness", "SPRT", "plant disease detection", "UAV", "semi-supervised learning"]
+}

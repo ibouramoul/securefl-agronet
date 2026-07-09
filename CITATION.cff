@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "SecureFL-AgroNet: Audit-Anchored Federated Learning for Plant Disease Detection"
+abstract: >
+  Reproducibility package for an expert-audited semi-supervised federated learning
+  framework with SPRT-based Byzantine detection and reversible-quarantine rehabilitation,
+  evaluated on PlantVillage over a heterogeneous UAV/robot/smartphone fleet.
+authors:
+  - family-names: Bouramoul
+    given-names: Imed Eddine
+    affiliation: "IAOA Laboratory, Larbi Ben M'hidi University, Oum El Bouaghi, Algeria"
+version: 1.0.0
+date-released: 2026-07-09
+license: MIT
+keywords:
+  - federated learning
+  - semi-supervised learning
+  - Byzantine robustness
+  - sequential probability ratio test
+  - plant disease detection
+  - UAV
